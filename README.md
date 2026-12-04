@@ -71,60 +71,47 @@ Development
 </table>
 
 ---
-
 ## 🚀 What I'm Building
 
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/rickchoudhary115/MULTIAGENT_AI_SYSTEM/main/frontend/src/assets/kivo-raccoon.svg" width="45" alt="Kivo AI Raccoon Logo"/>
-  Kivo AI
-</h1>
+<h1 align="center">🧞 Genie AI Builder Workspace</h1>
 
 <div align="center">
 
-### A Full-Stack Multi-Agent AI Platform
+### A Workspace for Building, Managing & Integrating AI Agents
 
-[![Repo](https://img.shields.io/badge/View%20Repo-MULTIAGENT__AI__SYSTEM-7B2FF7?style=for-the-badge&logo=github)](https://github.com/rickchoudhary115/MULTIAGENT_AI_SYSTEM)
+[![Repo](https://img.shields.io/badge/View%20Repo-Genie%20AI%20Builder-7B2FF7?style=for-the-badge&logo=github)](https://github.com/rickchoudhary115/Genie_Ai_Builder_Workspace)
+
+![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Express](https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Tailwind](https://img.shields.io/badge/Tailwind_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 
 </div>
 
 <table align="center">
 <tr>
-<td align="center">💬<br><b>AI Chat</b></td>
-<td align="center">🔎<br><b>Web Search</b></td>
-<td align="center">💻<br><b>Coding Agent</b></td>
-<td align="center">📄<br><b>PDF Agent</b></td>
-<td align="center">📊<br><b>PPT Agent</b></td>
+<td align="center">🤖<br><b>Create Agents</b></td>
+<td align="center">🗂️<br><b>Manage Agents</b></td>
+<td align="center">🔌<br><b>Integrations</b></td>
 </tr>
 <tr>
-<td align="center">👁️<br><b>Vision</b></td>
-<td align="center">🧠<br><b>RAG</b></td>
-<td align="center">🔗<br><b>Multi-Agent</b></td>
-<td align="center">📦<br><b>Artifacts</b></td>
-<td align="center">💳<br><b>Billing</b></td>
-</tr>
-<tr>
-<td align="center">🔐<br><b>Auth</b></td>
-<td align="center">⚡<br><b>Redis Memory</b></td>
-<td align="center">🤖<br><b>LLM Routing</b></td>
-<td align="center">☁️<br><b>Cloud Ready</b></td>
-<td align="center">🚀<br><b>Production</b></td>
+<td align="center">🔐<br><b>Firebase Auth</b></td>
+<td align="center">🧠<br><b>Redux State</b></td>
+<td align="center">🍃<br><b>MongoDB</b></td>
 </tr>
 </table>
 
-### 🏗️ Kivo Architecture
+### 🏗️ Genie Architecture
 
 ```mermaid
 flowchart TD
-    UI["🦝 Kivo AI<br/>React + Vite UI"] --> GW["Gateway<br/>Express / Proxy"]
-    GW --> AUTH["🔐 Auth<br/>Firebase"]
-    GW --> CHAT["💬 Chat Service"]
-    GW --> AGENT["🤖 Agent<br/>LangGraph"]
-    AGENT --> CODE["💻 Coding"]
-    AGENT --> SEARCH["🔎 Search"]
-    AGENT --> PDF["📄 PDF"]
-    AGENT --> PPT["📊 PPT"]
-    AGENT --> VIS["👁️ Vision"]
-    CODE & SEARCH & PDF & PPT & VIS --> LLM["🧠 LLM Layer<br/>Groq / Gemini"]
+    UI["🧞 Genie UI<br/>React 19 + Tailwind 4 + Redux"] --> API["⚙️ Express 5 API"]
+    UI --> AUTH["🔐 Firebase Auth"]
+    API --> AGENTS["🤖 Agents<br/>create · manage"]
+    API --> INT["🔌 Integrations"]
+    API --> DB[("🍃 MongoDB")]
 ```
 
 ---
